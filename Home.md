@@ -1,1 +1,1 @@
-Welcome to the Evaluaci-n-proyecto-IA-Caf- wiki!
+MODELO DETECCIÓN DE ROYA DEL CAFÉ CON IA MÓVIL OFFLINE
