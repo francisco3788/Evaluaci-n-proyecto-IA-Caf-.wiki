@@ -2,7 +2,7 @@
 
 | Vista | Descripción | Imagen |
 |-------|-------------|--------|
-| **🔍 Contexto** | Muestra cómo el sistema interactúa con los actores externos. | ![Vista de Contexto] [WhatsApp Image 2026-02-19 at 3 19 22 PM](https://github.com/user-attachments/assets/c8cf3553-05ef-434b-b248-dbcd21df76a5)
+| **🔍 Contexto** | Muestra cómo el sistema interactúa con los actores externos. | ![Vista de Contexto] ![WhatsApp Image 2026-02-19 at 3 19 22 PM](https://github.com/user-attachments/assets/c8cf3553-05ef-434b-b248-dbcd21df76a5)
 | **🚀 Despliegue** |
 ![Despliegue](https://github.com/user-attachments/assets/50fb1d3d-f9d1-4b3b-a142-0f21c3cae2c4)
  Representa la infraestructura tecnológica del sistema (servidores, redes, contenedores). | ![Vista de Despliegue] |
