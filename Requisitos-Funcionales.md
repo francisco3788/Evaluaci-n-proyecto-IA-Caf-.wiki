@@ -7,4 +7,3 @@
 | **RF05** | Confianza del resultado | El sistema debe mostrar un porcentaje de confianza asociado a la clasificación. |
 | **RF06** | Flujo completo | El sistema debe permitir el flujo captura → análisis → resultado sin cerrar la aplicación. |
 | **RF07** | Manejo básico de error | El sistema debe notificar al usuario si la imagen no puede ser procesada. |
-| **RF08** | Eliminación de Oferta de Empleo | Las empresas deben poder eliminar sus ofertas de empleo publicadas. <br> Al eliminar una oferta, esta debe desaparecer del sistema y no ser visible para los candidatos. |
